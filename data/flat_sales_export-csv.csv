@@ -1,0 +1,574 @@
+transaction_id,transaction_date,branch_id,branch_name,branch_address,pharmacist_id,pharmacist_name,customer_id,customer_name,customer_phone,payment_method,product_id,product_name,category_name,unit_price,quantity_sold,total_line_price
+TXN-7001,7/1/2026 13:37,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7001,7/1/2026 13:37,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,1,540
+TXN-7001,7/1/2026 13:37,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,455,1,455
+TXN-7004,7/1/2026 16:22,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,4,256
+TXN-7004,7/1/2026 16:22,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,2,624
+TXN-7004,7/1/2026 16:22,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,172,1,172
+TXN-7006,7/1/2026 10:35,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-48235,Omar El-Sayed,+20 10 0434 5976,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,1,312
+TXN-7007,7/2/2026 15:36,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,InstaPay,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,1,68
+TXN-7007,7/2/2026 15:36,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,InstaPay,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,2,132
+TXN-7007,7/2/2026 15:36,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,InstaPay,SKU-1007,Concor 5 mg,Cardiovascular,92,2,184
+TXN-7008,7/2/2026 17:32,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,InstaPay,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7008,7/2/2026 17:32,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,InstaPay,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7008,7/2/2026 17:32,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,InstaPay,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,1,132
+TXN-7009,7/2/2026 15:01,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-91677,Aya Farouk,1227151814,InstaPay,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7009,7/2/2026 15:01,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-91677,Aya Farouk,1227151814,InstaPay,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,2,104
+TXN-7009,7/2/2026 15:01,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-91677,Aya Farouk,1227151814,InstaPay,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,4,164
+TXN-7009,7/2/2026 15:01,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-91677,Aya Farouk,1227151814,InstaPay,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7011,7/3/2026 18:11,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,2,316
+TXN-7014,7/3/2026 10:57,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-43611,Mariam Nasser,1197823480,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,610,1,610
+TXN-7017,7/4/2026 14:34,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-96727,Reem Nasser,1020751130,InstaPay,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,2,128
+TXN-7017,7/4/2026 14:34,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-96727,Reem Nasser,1020751130,InstaPay,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,1,68
+TXN-7017,7/4/2026 14:34,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-96727,Reem Nasser,1020751130,InstaPay,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7019,7/4/2026 17:17,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-27671,Omar Ragab,1571048191,Card,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,3,1620
+TXN-7019,7/4/2026 17:17,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-27671,Omar Ragab,1571048191,Card,SKU-1001,Panadol Extra,Pain Relief,72,4,288
+TXN-7020,7/4/2026 21:28,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-21372,Aya Hassan,1268605733,InstaPay,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7020,7/4/2026 21:28,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-21372,Aya Hassan,1268605733,InstaPay,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7023,7/5/2026 20:23,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-83755,Mona Hegazy,1160436506,Cash,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,1,84
+TXN-7023,7/5/2026 20:23,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-83755,Mona Hegazy,1160436506,Cash,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,2,92
+TXN-7023,7/5/2026 20:23,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-83755,Mona Hegazy,1160436506,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,3,162
+TXN-7023,7/5/2026 20:23,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-83755,Mona Hegazy,1160436506,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,3,258
+TXN-7024,7/5/2026 15:09,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-55196,Mostafa Ezzat,1576777825,Card,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7024,7/5/2026 15:09,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-55196,Mostafa Ezzat,1576777825,Card,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,2,168
+TXN-7024,7/5/2026 15:09,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-55196,Mostafa Ezzat,1576777825,Card,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,2,108
+TXN-7024,7/5/2026 15:09,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-55196,Mostafa Ezzat,1576777825,Card,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,3,204
+TXN-7027,7/5/2026 10:34,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,2,136
+TXN-7029,7/6/2026 10:21,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,1,540
+TXN-7029,7/6/2026 10:21,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,4,164
+TXN-7031,7/6/2026 13:54,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-62756,Omar Ezzat,1563218552,Card,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,2,36
+TXN-7031,7/6/2026 13:54,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-62756,Omar Ezzat,1563218552,Card,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7034,7/6/2026 13:01,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-89585,Ali El-Sayed,1552171365,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,3,114
+TXN-7037,7/7/2026 21:22,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,2,132
+TXN-7037,7/7/2026 21:22,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,2,82
+TXN-7037,7/7/2026 21:22,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1030,Similac Gold 1 (400g),Baby Care,598,2,1196
+TXN-7038,7/7/2026 12:35,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,Card,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7038,7/7/2026 12:35,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,Card,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7038,7/7/2026 12:35,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,Card,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7038,7/7/2026 12:35,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,Card,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7039,7/7/2026 21:15,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-63022,Sara Farouk,1146859470,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7041,7/7/2026 11:41,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-86297,Mostafa Shalaby,1536019223,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,3,114
+TXN-7041,7/7/2026 11:41,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-86297,Mostafa Shalaby,1536019223,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,3,396
+TXN-7041,7/7/2026 11:41,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-86297,Mostafa Shalaby,1536019223,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7044,7/8/2026 16:07,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-91770,Mona Ezzat,+20 11 9072 1870,InstaPay,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7046,7/8/2026 20:21,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-87082,Dina Lotfy,1515796116,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7046,7/8/2026 20:21,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-87082,Dina Lotfy,1515796116,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7047,7/8/2026 16:14,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,,,,Card,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7047,7/8/2026 16:14,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,,,,Card,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7050,7/9/2026 9:09,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-99104,Ali Lotfy,1579723167,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,1,312
+TXN-7050,7/9/2026 9:09,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-99104,Ali Lotfy,1579723167,Cash,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7050,7/9/2026 9:09,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-99104,Ali Lotfy,+20 15 7972 3167,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,4,344
+TXN-7052,7/9/2026 18:48,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-57081,Omar Fawzy,+20 15 5450 6775,Cash,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7054,7/9/2026 12:43,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-79122,Tarek Gaber,1269989348,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,2,76
+TXN-7055,7/9/2026 17:07,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,,,,Cash,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7055,7/9/2026 17:07,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,,,,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,1,540
+TXN-7057,7/10/2026 19:27,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-17530,Mahmoud Ezzat,+20 10 6568 5117,Card,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7058,7/10/2026 21:36,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-84944,Mostafa Hassan,+20 11 9674 1361,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7058,7/10/2026 21:36,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-84944,Mostafa Hassan,1196741361,Cash,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,4,272
+TXN-7058,7/10/2026 21:36,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-84944,Mostafa Hassan,1196741361,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,2,264
+TXN-7059,7/10/2026 10:28,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-39440,Aya Ibrahim,1070613561,Card,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,1,84
+TXN-7059,7/10/2026 10:28,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-39440,Aya Ibrahim,1070613561,Card,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,3,138
+TXN-7060,7/10/2026 20:03,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-26876,Reem Gaber,+20 15 8633 5778,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7060,7/10/2026 20:03,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-26876,Reem Gaber,1586335778,Cash,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7063,7/11/2026 10:46,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-86297,Mostafa Shalaby,1536019223,Card,SKU-1010,Glucophage 1000,Diabetes,68,1,68
+TXN-7063,7/11/2026 10:46,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-86297,Mostafa Shalaby,1536019223,Card,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7064,7/11/2026 10:45,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-43700,Youssef Soliman,1036870565,Card,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7064,7/11/2026 10:45,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-43700,Youssef Soliman,1036870565,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7066,7/11/2026 20:45,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-58782,Ahmed Ezzat,1514953044,Card,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,1,64
+TXN-7066,7/11/2026 20:45,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-58782,Ahmed Ezzat,1514953044,Card,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,2,108
+TXN-7069,7/12/2026 18:22,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-86297,Mostafa Shalaby,+20 15 3601 9223,Card,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,3,396
+TXN-7072,7/12/2026 17:51,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-86590,Hana Abdelaziz,1511941265,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,3,630
+TXN-7072,7/12/2026 17:51,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-86590,Hana Abdelaziz,1511941265,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7072,7/12/2026 17:51,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-86590,Hana Abdelaziz,1511941265,Cash,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,172,1,172
+TXN-7073,7/12/2026 11:07,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-38170,Mohamed Ibrahim,1064827799,InstaPay,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7075,7/13/2026 16:50,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-94033,Tarek Lotfy,1065060842,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7076,7/13/2026 21:52,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-30220,Rania Hegazy,1096410618,Card,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7077,7/14/2026 11:51,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-86590,Hana Abdelaziz,+20 15 1194 1265,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,2,104
+TXN-7077,7/14/2026 11:51,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-86590,Hana Abdelaziz,1511941265,Cash,SKU-1025,Bepanthen Cream 30g,Skin Care,142,1,142
+TXN-7079,7/14/2026 17:43,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-62756,Omar Ezzat,+20 15 6321 8552,InstaPay,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7079,7/14/2026 17:43,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-62756,Omar Ezzat,1563218552,InstaPay,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,34
+TXN-7081,7/15/2026 9:40,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-39440,Aya Ibrahim,1070613561,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7081,7/15/2026 9:40,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-39440,Aya Ibrahim,1070613561,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,2,264
+TXN-7081,7/15/2026 9:40,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-39440,Aya Ibrahim,1070613561,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7081,7/15/2026 9:40,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-39440,Aya Ibrahim,1070613561,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,4,208
+TXN-7084,7/15/2026 12:45,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-71706,Nour Ezzat,1188464438,InstaPay,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7084,7/15/2026 12:45,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-71706,Nour Ezzat,+20 11 8846 4438,InstaPay,SKU-1023,Antinal 24 Caps,Digestive Health,38,1,38
+TXN-7087,7/16/2026 14:29,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-35890,Hana Naguib,1132043634,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7089,7/16/2026 17:28,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-23230,Mariam Shalaby,1551415367,InstaPay,SKU-1029,Pampers 4 Maxi 52,Baby Care,455,2,910
+TXN-7089,7/16/2026 17:28,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-23230,Mariam Shalaby,1551415367,InstaPay,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7089,7/16/2026 17:28,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-23230,Mariam Shalaby,1551415367,InstaPay,SKU-1023,Antinal 24 Caps,Digestive Health,38,1,38
+TXN-7091,7/16/2026 18:03,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-99104,Ali Lotfy,1579723167,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7093,7/17/2026 12:53,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-48235,Omar El-Sayed,1004345976,Card,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7096,7/17/2026 9:58,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,1,248
+TXN-7096,7/17/2026 9:58,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,3,204
+TXN-7096,7/17/2026 9:58,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,1,312
+TXN-7099,7/17/2026 19:52,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-91126,Reem Lotfy,1552143529,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,2,496
+TXN-7099,7/17/2026 19:52,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-91126,Reem Lotfy,+20 15 5214 3529,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7100,7/18/2026 19:11,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,1,64
+TXN-7100,7/18/2026 19:11,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7100,7/18/2026 19:11,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,455,1,455
+TXN-7100,7/18/2026 19:11,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7103,7/18/2026 15:45,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-82649,Sara Farouk,1274908801,InstaPay,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,1,312
+TXN-7103,7/18/2026 15:45,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-82649,Sara Farouk,1274908801,InstaPay,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,3,744
+TXN-7104,7/18/2026 21:30,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-35481,Salma Kamel,1580124300,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,2,132
+TXN-7104,7/18/2026 21:30,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-35481,Salma Kamel,+20 15 8012 4300,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,4,992
+TXN-7104,7/18/2026 21:30,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-35481,Salma Kamel,1580124300,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,1,38
+TXN-7106,7/19/2026 10:06,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-50306,Hassan Soliman,1058806059,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,4,208
+TXN-7106,7/19/2026 10:06,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-50306,Hassan Soliman,+20 10 5880 6059,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7108,7/19/2026 21:55,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-96761,Mariam Mansour,1535321727,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7108,7/19/2026 21:55,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-96761,Mariam Mansour,1535321727,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,2,496
+TXN-7108,7/19/2026 21:55,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-96761,Mariam Mansour,1535321727,Cash,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7109,7/19/2026 11:53,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohammed Saber,CU-58169,Yasmin Hassan,1023158761,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,1,38
+TXN-7109,7/19/2026 11:53,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-58169,Yasmin Hassan,1023158761,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,1,312
+TXN-7110,7/19/2026 21:10,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-62399,Ali Farouk,1090092637,Cash,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,1,64
+TXN-7110,7/19/2026 21:10,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-62399,Ali Farouk,1090092637,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,610,3,1830
+TXN-7110,7/19/2026 21:10,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-62399,Ali Farouk,1090092637,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7110,7/19/2026 21:10,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-62399,Ali Farouk,1090092637,Cash,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,3,354
+TXN-7112,7/20/2026 13:47,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Card,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7115,7/20/2026 20:48,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-35481,Salma Kamel,+20 15 8012 4300,InstaPay,SKU-1032,Sudocrem 125g,Baby Care,210,2,420
+TXN-7115,7/20/2026 20:48,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-35481,Salma Kamel,1580124300,InstaPay,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7118,7/21/2026 13:50,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-72927,Rania Lotfy,1192978345,Cash,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,3,54
+TXN-7120,7/21/2026 16:36,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-32196,Mostafa Farouk,1569434718,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7120,7/21/2026 16:36,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-32196,Mostafa Farouk,+20 15 6943 4718,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7121,7/21/2026 13:38,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-52813,Yasmin Kamel,1528097932,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7123,7/22/2026 20:29,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-59644,Amr Hassan,1168272647,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,4,264
+TXN-7126,7/22/2026 15:12,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-96727,Reem Nasser,1020751130,InstaPay,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,4,336
+TXN-7126,7/22/2026 15:12,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-96727,Reem Nasser,1020751130,InstaPay,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,1,68
+TXN-7129,7/23/2026 13:07,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-63022,Sara Farouk,1146859470,Cash,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,2,36
+TXN-7129,7/23/2026 13:07,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-63022,Sara Farouk,1146859470,Cash,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,1,72
+TXN-7130,7/23/2026 14:43,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,,,,InstaPay,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7132,7/23/2026 15:18,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-27671,Omar Ragab,1571048191,Card,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7132,7/23/2026 15:18,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-27671,Omar Ragab,1571048191,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,2,132
+TXN-7133,7/24/2026 17:43,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-59319,Laila Hassan,1110057672,InstaPay,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,3,156
+TXN-7133,7/24/2026 17:43,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-59319,Laila Hassan,1110057672,InstaPay,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7135,7/24/2026 10:30,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-89823,Karim Mahmoud,1517320909,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,2,316
+TXN-7137,7/24/2026 17:44,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-31004,Amr Badawy,1212392998,InstaPay,SKU-1007,Concor 5 mg,Cardiovascular,92,4,368
+TXN-7137,7/24/2026 17:44,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-31004,Amr Badawy,1212392998,InstaPay,SKU-1025,Bepanthen Cream 30g,Skin Care,142,1,142
+TXN-7138,7/25/2026 16:23,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-48235,Omar El-Sayed,1004345976,Card,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7138,7/25/2026 16:23,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-48235,Omar El-Sayed,1004345976,Card,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,2,624
+TXN-7140,7/25/2026 20:49,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-57081,Omar Fawzy,1554506775,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,2,624
+TXN-7143,7/25/2026 18:47,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-10109,Mona Sherif,1568023904,Card,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,4,1380
+TXN-7144,7/26/2026 12:42,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-71042,Hassan Shalaby,1245742175,Card,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,172,1,172
+TXN-7146,7/26/2026 15:01,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-72927,Rania Lotfy,1192978345,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7146,7/26/2026 15:01,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-72927,Rania Lotfy,1192978345,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,455,1,455
+TXN-7146,7/26/2026 15:01,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-72927,Rania Lotfy,1192978345,Cash,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,2,168
+TXN-7148,7/26/2026 19:35,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-37599,Khaled Mansour,1084824080,InstaPay,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7149,7/27/2026 12:44,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-79122,Tarek Gaber,+20 12 6998 9348,Cash,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,2,144
+TXN-7149,7/27/2026 12:44,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-79122,Tarek Gaber,1269989348,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,2,1196
+TXN-7150,7/27/2026 16:31,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-45142,Omar Naguib,1594519362,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,4,528
+TXN-7152,7/27/2026 20:38,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,,,,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7152,7/27/2026 20:38,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,,,,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,610,2,1220
+TXN-7155,7/28/2026 11:51,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-92938,Karim Farouk,1543404431,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,1,312
+TXN-7155,7/28/2026 11:51,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-92938,Karim Farouk,1543404431,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,610,1,610
+TXN-7157,7/28/2026 12:28,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-96761,Mariam Mansour,1535321727,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,4,840
+TXN-7157,7/28/2026 12:28,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-96761,Mariam Mansour,1535321727,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,2,76
+TXN-7160,7/28/2026 21:51,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-47679,Hassan Naguib,1097727125,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7160,7/28/2026 21:51,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-47679,Hassan Naguib,1097727125,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,3,936
+TXN-7160,7/28/2026 21:51,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-47679,Hassan Naguib,+20 10 9772 7125,Cash,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7160,7/28/2026 21:51,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-47679,Hassan Naguib,1097727125,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,2,1080
+TXN-7163,7/28/2026 14:04,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7163,7/28/2026 14:04,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,1,72
+TXN-7165,7/29/2026 11:29,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7165,7/29/2026 11:29,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1025,Bepanthen Cream 30g,Skin Care,142,1,142
+TXN-7165,7/29/2026 11:29,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7166,7/29/2026 13:07,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7166,7/29/2026 13:07,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7166,7/29/2026 13:07,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7167,7/29/2026 17:58,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-59644,Amr Hassan,1168272647,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,2,184
+TXN-7167,7/29/2026 17:58,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-59644,Amr Hassan,1168272647,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7170,7/30/2026 21:04,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-40223,Sara Hegazy,1100811672,Cash,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7170,7/30/2026 21:04,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-40223,Sara Hegazy,1100811672,Cash,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7172,7/30/2026 12:59,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-60599,Reem Fawzy,1234943910,Card,SKU-1021,Ventolin Inhaler,Cold & Flu,86,3,258
+TXN-7175,7/30/2026 11:53,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7175,7/30/2026 11:53,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Cash,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,172,2,344
+TXN-7176,7/30/2026 18:50,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-97934,Sara Ezzat,1203680610,Card,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,1,84
+TXN-7176,7/30/2026 18:50,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-97934,Sara Ezzat,1203680610,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7177,7/31/2026 20:20,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-37576,Khaled Hegazy,1044190422,Card,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7180,7/31/2026 11:59,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-89631,Heba Badawy,+20 11 9652 3637,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7180,7/31/2026 11:59,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-89631,Heba Badawy,1196523637,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,455,2,910
+TXN-7182,7/31/2026 20:46,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,1,18
+TXN-7182,7/31/2026 20:46,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,1,540
+TXN-7182,7/31/2026 20:46,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,1,248
+TXN-7184,8/1/2026 11:17,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-35481,Salma Kamel,1580124300,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7184,8/1/2026 11:17,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-35481,Salma Kamel,1580124300,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7184,8/1/2026 11:17,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-35481,Salma Kamel,1580124300,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,1,312
+TXN-7184,8/1/2026 11:17,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-35481,Salma Kamel,1580124300,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,2,316
+TXN-7187,8/1/2026 11:56,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,,,,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,610,1,610
+TXN-7189,8/2/2026 13:43,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7192,8/2/2026 9:55,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-86297,Mostafa Shalaby,1536019223,Card,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7192,8/2/2026 9:55,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-86297,Mostafa Shalaby,1536019223,Card,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7192,8/2/2026 9:55,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-86297,Mostafa Shalaby,1536019223,Card,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7192,8/2/2026 9:55,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-86297,Mostafa Shalaby,1536019223,Card,SKU-1025,Bepanthen Cream 30g,Skin Care,142,1,142
+TXN-7194,8/3/2026 11:48,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,,,,Card,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,2,690
+TXN-7195,8/3/2026 18:20,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-59319,Laila Hassan,1110057672,Cash,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7195,8/3/2026 18:20,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-59319,Laila Hassan,1110057672,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7198,8/3/2026 21:33,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-63105,Laila Lotfy,1546301029,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7198,8/3/2026 21:33,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-63105,Laila Lotfy,1546301029,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,2,172
+TXN-7199,8/4/2026 20:51,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-30091,Hana Naguib,1240660460,InstaPay,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7199,8/4/2026 20:51,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-30091,Hana Naguib,+20 12 4066 0460,InstaPay,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,3,54
+TXN-7199,8/4/2026 20:51,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-30091,Hana Naguib,+20 12 4066 0460,InstaPay,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,3,54
+TXN-7199,8/4/2026 20:51,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-30091,Hana Naguib,1240660460,InstaPay,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,1,84
+TXN-7201,8/4/2026 16:53,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,455,1,455
+TXN-7201,8/4/2026 16:53,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,3,198
+TXN-7201,8/4/2026 16:53,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7202,8/4/2026 15:34,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-45142,Omar Naguib,1594519362,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,2,1196
+TXN-7205,8/4/2026 18:52,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,+20 12 9314 4334,Cash,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7208,8/5/2026 13:03,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-61479,Hana Shalaby,1209771701,InstaPay,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,1,18
+TXN-7208,8/5/2026 13:03,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-61479,Hana Shalaby,1209771701,InstaPay,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7208,8/5/2026 13:03,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-61479,Hana Shalaby,1209771701,InstaPay,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,2,82
+TXN-7209,8/5/2026 9:37,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-21372,Aya Hassan,1268605733,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7211,8/6/2026 16:33,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,3,354
+TXN-7211,8/6/2026 16:33,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,2,136
+TXN-7211,8/6/2026 16:33,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7212,8/6/2026 10:34,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-49420,Mona Soliman,1032838405,Card,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7212,8/6/2026 10:34,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-49420,Mona Soliman,+20 10 3283 8405,Card,SKU-1030,Similac Gold 1 (400g),Baby Care,598,2,1196
+TXN-7212,8/6/2026 10:34,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-49420,Mona Soliman,1032838405,Card,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,1,132
+TXN-7212,8/6/2026 10:34,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-49420,Mona Soliman,1032838405,Card,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,172,1,172
+TXN-7214,8/6/2026 10:50,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-97249,Yasmin Fawzy,1004722480,InstaPay,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7214,8/6/2026 10:50,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-97249,Yasmin Fawzy,1004722480,InstaPay,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,2,690
+TXN-7216,8/7/2026 20:05,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-62756,Omar Ezzat,1563218552,Cash,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,2,36
+TXN-7216,8/7/2026 20:05,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-62756,Omar Ezzat,+20 15 6321 8552,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7218,8/7/2026 15:36,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-62756,Omar Ezzat,1563218552,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7221,8/7/2026 14:15,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7221,8/7/2026 14:15,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,2,496
+TXN-7221,8/7/2026 14:15,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7223,8/7/2026 10:19,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-57081,Omar Fawzy,1554506775,Cash,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7223,8/7/2026 10:19,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-57081,Omar Fawzy,1554506775,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,455,1,455
+TXN-7224,8/8/2026 18:00,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-21372,Aya Hassan,+20 12 6860 5733,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,610,1,610
+TXN-7224,8/8/2026 18:00,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-21372,Aya Hassan,1268605733,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7224,8/8/2026 18:00,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-21372,Aya Hassan,+20 12 6860 5733,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7225,8/8/2026 16:21,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-71042,Hassan Shalaby,1245742175,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7226,8/8/2026 9:30,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-38170,Mohamed Ibrahim,1064827799,InstaPay,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,1,312
+TXN-7226,8/8/2026 9:30,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-38170,Mohamed Ibrahim,1064827799,InstaPay,SKU-1021,Ventolin Inhaler,Cold & Flu,94.6,1,94.6
+TXN-7226,8/8/2026 9:30,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-38170,Mohamed Ibrahim,1064827799,InstaPay,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,1,72
+TXN-7229,8/9/2026 13:59,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-11720,Tarek Lotfy,+20 15 2427 5358,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,2,316
+TXN-7229,8/9/2026 13:59,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,2,172
+TXN-7229,8/9/2026 13:59,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,1,72
+TXN-7229,8/9/2026 13:59,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,2,184
+TXN-7232,8/9/2026 12:03,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-76217,Mahmoud Hassan,1271790265,Cash,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,2,36
+TXN-7232,8/9/2026 12:03,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-76217,Mahmoud Hassan,1271790265,Cash,SKU-1001,Panadol Extra,Pain Relief,72,1,72
+TXN-7232,8/9/2026 12:03,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-76217,Mahmoud Hassan,1271790265,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7232,8/9/2026 12:03,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-76217,Mahmoud Hassan,+20 12 7179 0265,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7234,8/9/2026 19:09,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-51208,Mahmoud Fawzy,1500398039,Card,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7234,8/9/2026 19:09,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-51208,Mahmoud Fawzy,+20 15 0039 8039,Card,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,610,1,610
+TXN-7235,8/9/2026 15:53,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-62399,Ali Farouk,+20 10 9009 2637,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7235,8/9/2026 15:53,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-62399,Ali Farouk,1090092637,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,3,156
+TXN-7235,8/9/2026 15:53,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-62399,Ali Farouk,1090092637,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7236,8/10/2026 14:15,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohammed Saber,CU-68470,Youssef Nasser,1238779114,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7237,8/10/2026 10:14,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-38313,Aya Farouk,1183546354,InstaPay,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7240,8/10/2026 13:24,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,312,3,936
+TXN-7242,8/11/2026 16:11,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-63105,Laila Lotfy,1546301029,Card,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,2,184
+TXN-7242,8/11/2026 16:11,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-63105,Laila Lotfy,1546301029,Card,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7245,8/11/2026 11:18,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-84944,Mostafa Hassan,1196741361,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,455,1,455
+TXN-7246,8/11/2026 9:49,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-87082,Dina Lotfy,1515796116,Cash,SKU-1025,Bepanthen Cream 30g,Skin Care,142,1,142
+TXN-7249,8/11/2026 17:06,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,610,2,1220
+TXN-7249,8/11/2026 17:06,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,2,76
+TXN-7249,8/11/2026 17:06,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1029,Pampers 4 Maxi 52,Baby Care,455,1,455
+TXN-7250,8/12/2026 18:30,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Card,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7250,8/12/2026 18:30,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Card,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,4,256
+TXN-7250,8/12/2026 18:30,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Card,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7253,8/12/2026 18:38,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-47679,Hassan Naguib,1097727125,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,2,236
+TXN-7254,8/12/2026 14:10,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-97249,Yasmin Fawzy,1004722480,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7256,8/13/2026 21:33,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-11720,Tarek Lotfy,+20 15 2427 5358,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7256,8/13/2026 21:33,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,2,1310
+TXN-7259,8/13/2026 21:25,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-57263,Mariam Ezzat,1193089801,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,3,354
+TXN-7260,8/13/2026 17:45,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,,,,Cash,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,1,18
+TXN-7260,8/13/2026 17:45,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,,,,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,2,690
+TXN-7260,8/13/2026 17:45,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,,,,Cash,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,1,72
+TXN-7260,8/13/2026 17:45,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,,,,Cash,SKU-1010,Glucophage 1000,Diabetes,68,1,68
+TXN-7262,8/14/2026 11:50,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-52836,Amr Fawzy,1271177551,Card,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7262,8/14/2026 11:50,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohammed Saber,CU-52836,Amr Fawzy,1271177551,Card,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7262,8/14/2026 11:50,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-52836,Amr Fawzy,1271177551,Card,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,2,128
+TXN-7265,8/14/2026 11:17,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,,,,InstaPay,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,610,2,1270
+TXN-7265,8/14/2026 11:17,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,,,,InstaPay,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,3,354
+TXN-7266,8/14/2026 16:14,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-66843,Tarek Gaber,1221963562,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7266,8/14/2026 16:14,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-66843,Tarek Gaber,1221963562,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,925,1,925
+TXN-7268,8/15/2026 17:02,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-47679,Hassan Naguib,1097727125,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7268,8/15/2026 17:02,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-47679,Hassan Naguib,1097727125,Cash,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,1,84
+TXN-7268,8/15/2026 17:02,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-47679,Hassan Naguib,1097727125,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,1,655
+TXN-7271,8/15/2026 15:14,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,,,,InstaPay,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7271,8/15/2026 15:14,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,,,,InstaPay,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,188,2,376
+TXN-7271,8/15/2026 15:14,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,,,,InstaPay,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7272,8/16/2026 19:28,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,Cash,SKU-1025,Bepanthen Cream 30g,Skin Care,142,1,142
+TXN-7274,8/16/2026 19:33,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-35481,Salma Kamel,1580124300,InstaPay,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,3,1965
+TXN-7274,8/16/2026 19:33,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-35481,Salma Kamel,1580124300,InstaPay,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,2,136
+TXN-7275,8/16/2026 19:23,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,,,,Cash,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,4,288
+TXN-7277,8/17/2026 19:23,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-57263,Mariam Ezzat,1193089801,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,2,1310
+TXN-7277,8/17/2026 19:23,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-57263,Mariam Ezzat,1193089801,Cash,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,1,18
+TXN-7277,8/17/2026 19:23,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-57263,Mariam Ezzat,1193089801,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,1,248
+TXN-7279,8/17/2026 21:37,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,3,1620
+TXN-7279,8/17/2026 21:37,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,1,655
+TXN-7282,8/17/2026 15:12,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,,,,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,990,1,990
+TXN-7282,8/17/2026 15:12,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,,,,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,2,236
+TXN-7285,8/18/2026 15:03,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-35481,Salma Kamel,+20 15 8012 4300,Card,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7286,8/18/2026 14:10,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-69006,Youssef Nasser,+20 11 7812 5862,Card,SKU-1025,Bepanthen Cream 30g,Skin Care,142,1,142
+TXN-7286,8/18/2026 14:10,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-69006,Youssef Nasser,1178125862,Card,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7286,8/18/2026 14:10,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-69006,Youssef Nasser,+20 11 7812 5862,Card,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7288,8/18/2026 14:21,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-62756,Omar Ezzat,1563218552,InstaPay,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7288,8/18/2026 14:21,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-62756,Omar Ezzat,1563218552,InstaPay,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,2,92
+TXN-7288,8/18/2026 14:21,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-62756,Omar Ezzat,1563218552,InstaPay,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,2,1310
+TXN-7288,8/18/2026 14:21,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-62756,Omar Ezzat,+20 15 6321 8552,InstaPay,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7291,8/18/2026 16:58,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-76217,Mahmoud Hassan,1271790265,Card,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,3,54
+TXN-7294,8/19/2026 19:40,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,InstaPay,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7294,8/19/2026 19:40,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,InstaPay,SKU-1023,Antinal 24 Caps,Digestive Health,38,1,38
+TXN-7294,8/19/2026 19:40,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,InstaPay,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,1,655
+TXN-7294,8/19/2026 19:40,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,InstaPay,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7296,8/19/2026 9:13,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-52813,Yasmin Kamel,1528097932,Card,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,1,68
+TXN-7298,8/19/2026 13:31,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-67871,Aya Ibrahim,1228558338,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,4,1956
+TXN-7300,8/20/2026 21:56,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-22822,Rania Soliman,+20 12 6633 5522,Card,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,2,1310
+TXN-7300,8/20/2026 21:56,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-22822,Rania Soliman,1266335522,Card,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7300,8/20/2026 21:56,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-22822,Rania Soliman,1266335522,Card,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7301,8/20/2026 13:37,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,,,,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,3,396
+TXN-7301,8/20/2026 13:37,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,,,,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,2,236
+TXN-7301,8/20/2026 13:37,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,,,,Cash,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,2,472
+TXN-7301,8/20/2026 13:37,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0102,Mohamed Saber,,,,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,2,366
+TXN-7302,8/20/2026 19:19,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-71706,Nour Ezzat,1188464438,Cash,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7302,8/20/2026 19:19,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-71706,Nour Ezzat,1188464438,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7304,8/20/2026 17:31,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-22091,Salma Badawy,1225390429,InstaPay,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7305,8/21/2026 20:26,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-38181,Karim Abdelaziz,+20 10 2749 8320,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,1,132
+TXN-7305,8/21/2026 20:26,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-38181,Karim Abdelaziz,1027498320,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,54,1,54
+TXN-7308,8/21/2026 9:36,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-98006,Mahmoud Abdelaziz,1254354397,Card,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7308,8/21/2026 9:36,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-98006,Mahmoud Abdelaziz,1254354397,Card,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,1,18
+TXN-7310,8/22/2026 12:24,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-99104,Ali Lotfy,1579723167,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7310,8/22/2026 12:24,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-99104,Ali Lotfy,1579723167,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,990,1,990
+TXN-7312,8/22/2026 19:01,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-37576,Khaled Hegazy,1044190422,Cash,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7312,8/22/2026 19:01,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-37576,Khaled Hegazy,1044190422,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,3,1965
+TXN-7313,8/22/2026 18:51,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,,,,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,2,978
+TXN-7313,8/22/2026 18:51,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,,,,Cash,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,6.4,1,6.4
+TXN-7313,8/22/2026 18:51,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,,,,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7314,8/22/2026 15:13,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-91770,Mona Ezzat,1190721870,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7314,8/22/2026 15:13,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-91770,Mona Ezzat,1190721870,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7314,8/22/2026 15:13,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-91770,Mona Ezzat,1190721870,Cash,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7314,8/22/2026 15:13,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-91770,Mona Ezzat,1190721870,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7317,8/23/2026 9:05,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-45142,Omar Naguib,1594519362,Card,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,188,1,188
+TXN-7320,8/23/2026 15:01,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-96330,Yasmin Mansour,1205956354,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7320,8/23/2026 15:01,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-96330,Yasmin Mansour,1205956354,Cash,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,188,1,188
+TXN-7320,8/23/2026 15:01,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-96330,Yasmin Mansour,+20 12 0595 6354,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,3,396
+TXN-7320,8/23/2026 15:01,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-96330,Yasmin Mansour,1205956354,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7322,8/23/2026 16:01,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohammed Saber,CU-23230,Mariam Shalaby,1551415367,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,2,1310
+TXN-7325,8/24/2026 16:02,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-22091,Salma Badawy,1225390429,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7325,8/24/2026 16:02,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-22091,Salma Badawy,1225390429,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,2,132
+TXN-7326,8/24/2026 18:51,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,2,104
+TXN-7326,8/24/2026 18:51,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,23.6,1,23.6
+TXN-7326,8/24/2026 18:51,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,,,,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7328,8/24/2026 21:19,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-67871,Aya Ibrahim,1228558338,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7328,8/24/2026 21:19,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-67871,Aya Ibrahim,1228558338,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,990,1,990
+TXN-7329,8/24/2026 10:24,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-43611,Mariam Nasser,1197823480,Card,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,3,708
+TXN-7332,8/25/2026 19:54,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,,,,InstaPay,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,2,978
+TXN-7333,8/25/2026 19:36,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-45142,Omar Naguib,1594519362,Card,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7333,8/25/2026 19:36,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-45142,Omar Naguib,1594519362,Card,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,2,496
+TXN-7335,8/25/2026 10:41,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-10109,Mona Sherif,1568023904,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7335,8/25/2026 10:41,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-10109,Mona Sherif,1568023904,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,3,396
+TXN-7336,8/26/2026 14:27,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-51555,Yasmin Naguib,1034107685,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,336,1,336
+TXN-7338,8/26/2026 19:09,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-38181,Karim Abdelaziz,1027498320,Card,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7340,8/26/2026 20:02,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-97934,Sara Ezzat,+20 12 0368 0610,Card,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7340,8/26/2026 20:02,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-97934,Sara Ezzat,1203680610,Card,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7340,8/26/2026 20:02,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-97934,Sara Ezzat,1203680610,Card,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7343,8/27/2026 11:25,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,InstaPay,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7345,8/27/2026 13:16,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-27671,Omar Ragab,1571048191,InstaPay,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,336,2,672
+TXN-7345,8/27/2026 13:16,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-27671,Omar Ragab,1571048191,InstaPay,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,2,82
+TXN-7346,8/27/2026 17:10,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-62399,Ali Farouk,1090092637,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,4,208
+TXN-7346,8/27/2026 17:10,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-62399,Ali Farouk,+20 10 9009 2637,Cash,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,2,168
+TXN-7348,8/28/2026 11:42,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Card,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,2,1080
+TXN-7351,8/28/2026 17:58,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-15527,Omar Ragab,1598420939,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,2,264
+TXN-7353,8/28/2026 14:46,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Cash,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,1,18
+TXN-7354,8/29/2026 18:18,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-97249,Yasmin Fawzy,1004722480,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,4,840
+TXN-7354,8/29/2026 18:18,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-97249,Yasmin Fawzy,+20 10 0472 2480,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,990,1,990
+TXN-7354,8/29/2026 18:18,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-97249,Yasmin Fawzy,1004722480,Cash,SKU-1029,Pampers 4 Maxi 52,Baby Care,489,2,978
+TXN-7354,8/29/2026 18:18,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-97249,Yasmin Fawzy,1004722480,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7357,8/29/2026 12:43,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-96761,Mariam Mansour,1535321727,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,1,540
+TXN-7358,8/29/2026 10:59,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-51208,Mahmoud Fawzy,1500398039,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,2,184
+TXN-7359,8/30/2026 16:16,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-72927,Rania Lotfy,1192978345,Card,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,2,1310
+TXN-7359,8/30/2026 16:16,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-72927,Rania Lotfy,1192978345,Card,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,1,540
+TXN-7359,8/30/2026 16:16,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-72927,Rania Lotfy,1192978345,Card,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7359,8/30/2026 16:16,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-72927,Rania Lotfy,+20 11 9297 8345,Card,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7361,8/30/2026 18:33,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Card,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7361,8/30/2026 18:33,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,+20 10 7390 8334,Card,SKU-1023,Antinal 24 Caps,Digestive Health,38,2,76
+TXN-7361,8/30/2026 18:33,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Card,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,3,156
+TXN-7362,8/31/2026 15:01,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-84944,Mostafa Hassan,1196741361,Card,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7365,8/31/2026 19:32,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,,,,Card,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7365,8/31/2026 19:32,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,,,,Card,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,4,2160
+TXN-7367,8/31/2026 16:54,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-17530,Mahmoud Ezzat,1065685117,Card,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,2,92
+TXN-7367,8/31/2026 16:54,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-17530,Mahmoud Ezzat,+20 10 6568 5117,Card,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7369,9/1/2026 20:34,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,3,123
+TXN-7371,9/1/2026 9:57,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-96727,Reem Nasser,1020751130,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,990,1,990
+TXN-7371,9/1/2026 9:57,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-96727,Reem Nasser,1020751130,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,2,104
+TXN-7373,9/1/2026 9:36,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-30538,Rania Ezzat,+20 15 3246 6561,Cash,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7376,9/2/2026 18:05,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-69006,Youssef Nasser,1178125862,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7376,9/2/2026 18:05,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-69006,Youssef Nasser,1178125862,Cash,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,1,84
+TXN-7378,9/2/2026 18:41,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-35890,Hana Naguib,1132043634,Cash,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7378,9/2/2026 18:41,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-35890,Hana Naguib,1132043634,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,4,1956
+TXN-7381,9/2/2026 16:57,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-26876,Reem Gaber,1586335778,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,1,248
+TXN-7381,9/2/2026 16:57,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-26876,Reem Gaber,+20 15 8633 5778,Cash,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7381,9/2/2026 16:57,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-26876,Reem Gaber,1586335778,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,3,114
+TXN-7381,9/2/2026 16:57,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-26876,Reem Gaber,1586335778,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7382,9/3/2026 13:12,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-22822,Rania Soliman,1266335522,InstaPay,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,2,1310
+TXN-7382,9/3/2026 13:12,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-22822,Rania Soliman,1266335522,InstaPay,SKU-1030,Similac Gold 1 (400g),Baby Care,598,3,1794
+TXN-7383,9/3/2026 20:37,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7383,9/3/2026 20:37,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Cash,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7384,9/4/2026 16:01,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-58782,Ahmed Ezzat,1514953044,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,3,1794
+TXN-7384,9/4/2026 16:01,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-58782,Ahmed Ezzat,+20 15 1495 3044,Cash,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,3,708
+TXN-7384,9/4/2026 16:01,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-58782,Ahmed Ezzat,1514953044,Cash,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,1,72
+TXN-7387,9/4/2026 21:18,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1012,Lantus SoloStar Pen,Diabetes,990,1,990
+TXN-7387,9/4/2026 21:18,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,1,489
+TXN-7387,9/4/2026 21:18,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7387,9/4/2026 21:18,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,1,540
+TXN-7389,9/4/2026 21:12,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-38170,Mohamed Ibrahim,1064827799,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7392,9/4/2026 14:25,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-23230,Mariam Shalaby,1551415367,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,336,2,672
+TXN-7395,9/5/2026 15:56,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-87082,Dina Lotfy,1515796116,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,2,690
+TXN-7398,9/5/2026 13:02,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-67871,Aya Ibrahim,1228558338,InstaPay,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,1,489
+TXN-7401,9/5/2026 12:19,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-79122,Tarek Gaber,1269989348,InstaPay,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,2,472
+TXN-7404,9/6/2026 17:55,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,,,,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7406,9/6/2026 18:15,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-38181,Karim Abdelaziz,+20 10 2749 8320,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7409,9/6/2026 11:45,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,InstaPay,SKU-1025,Bepanthen Cream 30g,Skin Care,142,2,284
+TXN-7409,9/6/2026 11:45,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,InstaPay,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7409,9/6/2026 11:45,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,InstaPay,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,336,1,336
+TXN-7410,9/7/2026 14:27,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-37599,Khaled Mansour,+20 10 8482 4080,InstaPay,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,3,708
+TXN-7411,9/7/2026 11:47,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,,,,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7411,9/7/2026 11:47,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,,,,Cash,SKU-1025,Bepanthen Cream 30g,Skin Care,142,2,284
+TXN-7412,9/8/2026 16:22,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-72559,Mariam Kamel,1003222680,Card,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,2,690
+TXN-7412,9/8/2026 16:22,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-72559,Mariam Kamel,+20 10 0322 2680,Card,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,2,236
+TXN-7414,9/8/2026 14:11,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-91770,Mona Ezzat,1190721870,Cash,SKU-1025,Bepanthen Cream 30g,Skin Care,142,1,142
+TXN-7415,9/8/2026 12:35,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,,,,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7415,9/8/2026 12:35,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,,,,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7416,9/9/2026 12:54,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohammed Saber,,,,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7416,9/9/2026 12:54,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0102,Mohamed Saber,,,,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,3,1035
+TXN-7418,9/9/2026 19:38,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-82649,Sara Farouk,1274908801,Cash,SKU-1025,Bepanthen Cream 30g,Skin Care,142,2,284
+TXN-7421,9/9/2026 10:53,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-37576,Khaled Hegazy,1044190422,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,1,132
+TXN-7423,9/9/2026 11:53,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-91770,Mona Ezzat,1190721870,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7426,9/10/2026 10:38,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-62399,Ali Farouk,1090092637,InstaPay,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7426,9/10/2026 10:38,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-62399,Ali Farouk,1090092637,InstaPay,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7428,9/10/2026 20:15,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-30538,Rania Ezzat,1532466561,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7430,9/10/2026 11:13,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-86297,Mostafa Shalaby,1536019223,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,4,2620
+TXN-7430,9/10/2026 11:13,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-86297,Mostafa Shalaby,1536019223,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7432,9/11/2026 11:30,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7432,9/11/2026 11:30,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,1,72
+TXN-7432,9/11/2026 11:30,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7432,9/11/2026 11:30,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,,,,Card,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,188,1,188
+TXN-7433,9/11/2026 18:40,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-37599,Khaled Mansour,1084824080,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7434,9/11/2026 15:16,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-74801,Reem Nasser,+20 12 0129 8255,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7434,9/11/2026 15:16,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-74801,Reem Nasser,1201298255,Card,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7434,9/11/2026 15:16,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-74801,Reem Nasser,+20 12 0129 8255,Card,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,1,489
+TXN-7437,9/12/2026 19:53,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-57263,Mariam Ezzat,1193089801,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,2,1196
+TXN-7438,9/12/2026 9:42,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-62399,Ali Farouk,+20 10 9009 2637,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,3,114
+TXN-7438,9/12/2026 9:42,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-62399,Ali Farouk,1090092637,Cash,SKU-1010,Glucophage 1000,Diabetes,68,1,68
+TXN-7440,9/12/2026 16:43,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-23230,Mariam Shalaby,1551415367,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,1,469
+TXN-7441,9/13/2026 19:40,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1025,Bepanthen Cream 30g,Skin Care,142,1,142
+TXN-7443,9/13/2026 12:17,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-67871,Aya Ibrahim,1228558338,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,2,1310
+TXN-7443,9/13/2026 12:17,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-67871,Aya Ibrahim,1228558338,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7446,9/13/2026 21:33,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,InstaPay,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7446,9/13/2026 21:33,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,InstaPay,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7447,9/14/2026 20:23,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-51395,Laila Fawzy,1034839126,Card,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,3,276
+TXN-7447,9/14/2026 20:23,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-51395,Laila Fawzy,1034839126,Card,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,2,472
+TXN-7448,9/14/2026 9:29,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-60599,Reem Fawzy,1234943910,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,1,540
+TXN-7451,9/14/2026 17:29,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-47679,Hassan Naguib,+20 10 9772 7125,Card,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,2,236
+TXN-7452,9/15/2026 10:29,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-28315,Ali Naguib,1152376464,Cash,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,2,472
+TXN-7454,9/15/2026 12:26,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-38313,Aya Farouk,1183546354,Card,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,2,144
+TXN-7457,9/15/2026 18:55,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-41781,Reem Nasser,1245078896,Card,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,4,208
+TXN-7457,9/15/2026 18:55,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-41781,Reem Nasser,1245078896,Card,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7458,9/16/2026 20:53,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-72927,Rania Lotfy,1192978345,InstaPay,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7458,9/16/2026 20:53,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-72927,Rania Lotfy,1192978345,InstaPay,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,1,248
+TXN-7458,9/16/2026 20:53,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-72927,Rania Lotfy,+20 11 9297 8345,InstaPay,SKU-1010,Glucophage 1000,Diabetes,68,1,68
+TXN-7458,9/16/2026 20:53,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-72927,Rania Lotfy,1192978345,InstaPay,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7461,9/16/2026 14:16,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Card,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7461,9/16/2026 14:16,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Card,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7461,9/16/2026 14:16,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,+20 12 4985 5208,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,2,132
+TXN-7461,9/16/2026 14:16,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Card,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7462,9/16/2026 12:29,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-58313,Mahmoud Ezzat,1009687852,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7463,9/16/2026 17:19,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-68470,Youssef Nasser,1238779114,Card,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7463,9/16/2026 17:19,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-68470,Youssef Nasser,1238779114,Card,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,34.5,2,69
+TXN-7463,9/16/2026 17:19,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-68470,Youssef Nasser,+20 12 3877 9114,Card,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7465,9/17/2026 15:19,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-84944,Mostafa Hassan,1196741361,Cash,SKU-1032,Sudocrem 125g,Baby Care,210,2,420
+TXN-7465,9/17/2026 15:19,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-84944,Mostafa Hassan,1196741361,Cash,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,4,184
+TXN-7466,9/17/2026 13:07,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-84944,Mostafa Hassan,1196741361,InstaPay,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7466,9/17/2026 13:07,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-84944,Mostafa Hassan,1196741361,InstaPay,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,2,690
+TXN-7466,9/17/2026 13:07,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-84944,Mostafa Hassan,1196741361,InstaPay,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,2,36
+TXN-7469,9/17/2026 12:37,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,336,1,336
+TXN-7469,9/17/2026 12:37,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7469,9/17/2026 12:37,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,+20 12 4985 5208,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,1,248
+TXN-7470,9/18/2026 14:32,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-48235,Omar El-Sayed,1004345976,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,1,92
+TXN-7470,9/18/2026 14:32,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-48235,Omar El-Sayed,1004345976,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7470,9/18/2026 14:32,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-48235,Omar El-Sayed,+20 10 0434 5976,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7471,9/18/2026 15:40,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,,,,Cash,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,2,144
+TXN-7473,9/19/2026 12:29,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-11720,Tarek Lotfy,1524275358,Card,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,2,168
+TXN-7473,9/19/2026 12:29,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-11720,Tarek Lotfy,1524275358,Card,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,1,64
+TXN-7474,9/19/2026 15:16,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-92213,Nour Kamel,1283454008,Cash,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,1,68
+TXN-7477,9/19/2026 17:24,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohammed Saber,CU-37599,Khaled Mansour,+20 10 8482 4080,Card,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,1,118
+TXN-7477,9/19/2026 17:24,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-37599,Khaled Mansour,1084824080,Card,SKU-1012,Lantus SoloStar Pen,Diabetes,990,1,990
+TXN-7477,9/19/2026 17:24,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohammed Saber,CU-37599,Khaled Mansour,1084824080,Card,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,1,132
+TXN-7477,9/19/2026 17:24,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,CU-37599,Khaled Mansour,1084824080,Card,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,1,52
+TXN-7480,9/19/2026 12:18,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-55196,Mostafa Ezzat,1576777825,InstaPay,SKU-1007,Concor 5 mg,Cardiovascular,92,1,92
+TXN-7481,9/20/2026 17:59,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-58782,Ahmed Ezzat,1514953044,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,2,82
+TXN-7481,9/20/2026 17:59,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-58782,Ahmed Ezzat,+20 15 1495 3044,Cash,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,188,1,188
+TXN-7484,9/20/2026 10:23,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-18160,Hassan Mansour,1249855208,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,1,540
+TXN-7485,9/20/2026 13:12,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,3,474
+TXN-7485,9/20/2026 13:12,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,1,655
+TXN-7488,9/20/2026 21:31,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7488,9/20/2026 21:31,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1029,Pampers 4 Maxi 52,Baby Care,489,1,489
+TXN-7490,9/21/2026 18:28,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,,,,Card,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,1,236
+TXN-7490,9/21/2026 18:28,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,,,,Card,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,2,236
+TXN-7490,9/21/2026 18:28,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0102,Mohamed Saber,,,,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,4,264
+TXN-7493,9/21/2026 9:33,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-35154,Amr Abdelaziz,1514893701,Card,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7493,9/21/2026 9:33,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0112,Omar Khalil,CU-35154,Amr Abdelaziz,1514893701,Card,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,2,168
+TXN-7495,9/21/2026 10:09,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,InstaPay,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7495,9/21/2026 10:09,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,InstaPay,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,4,288
+TXN-7495,9/21/2026 10:09,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,InstaPay,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,336,3,1008
+TXN-7495,9/21/2026 10:09,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-24862,Mostafa Ragab,1293144334,InstaPay,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7496,9/22/2026 10:19,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-70451,Mariam Kamel,+20 10 0835 5140,Card,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,2,690
+TXN-7496,9/22/2026 10:19,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-70451,Mariam Kamel,1008355140,Card,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,1,655
+TXN-7496,9/22/2026 10:19,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0108,Ahmed Zaki,CU-70451,Mariam Kamel,+20 10 0835 5140,Card,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,3,216
+TXN-7497,9/22/2026 18:08,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-27671,Omar Ragab,1571048191,InstaPay,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7498,9/22/2026 10:27,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-72559,Mariam Kamel,1003222680,Card,SKU-1010,Glucophage 1000mg 30 Tabs,Diabetes,68,2,136
+TXN-7501,9/23/2026 11:40,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,,,,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,1,132
+TXN-7504,9/23/2026 12:20,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,,,,Cash,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,3,162
+TXN-7504,9/23/2026 12:20,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,,,,Cash,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,1,84
+TXN-7504,9/23/2026 12:20,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,,,,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7506,9/23/2026 14:08,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-17530,Mahmoud Ezzat,1065685117,Cash,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,336,1,336
+TXN-7506,9/23/2026 14:08,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-17530,Mahmoud Ezzat,1065685117,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7506,9/23/2026 14:08,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-17530,Mahmoud Ezzat,1065685117,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,2,1196
+TXN-7509,9/24/2026 19:20,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-76217,Mahmoud Hassan,1271790265,Cash,SKU-1024,Gaviscon Liquid 200ml,Digestive Health,132,1,132
+TXN-7509,9/24/2026 19:20,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-76217,Mahmoud Hassan,1271790265,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,1,489
+TXN-7512,9/24/2026 21:19,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-77180,Hana El-Sayed,1292057198,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,4,632
+TXN-7512,9/24/2026 21:19,BR-04,Dawaya Dokki,"40 Tahrir St, Dokki, Giza",PH-0107,Rana Shawky,CU-77180,Hana El-Sayed,+20 12 9205 7198,Cash,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7514,9/24/2026 17:34,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-57081,Omar Fawzy,1554506775,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,1,86
+TXN-7514,9/24/2026 17:34,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-57081,Omar Fawzy,1554506775,Cash,SKU-1015,Omega-3 1000mg 30 Caps,Vitamins & Supplements,345,1,345
+TXN-7514,9/24/2026 17:34,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-57081,Omar Fawzy,+20 15 5450 6775,Cash,SKU-1004,Augmentin 1g 14 Tabs,Antibiotics,188,1,188
+TXN-7514,9/24/2026 17:34,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-57081,Omar Fawzy,1554506775,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,1,248
+TXN-7516,9/24/2026 18:10,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,,,,Card,SKU-1032,Sudocrem 125g,Baby Care,210,1,210
+TXN-7518,9/25/2026 21:12,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7518,9/25/2026 21:12,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,,,,Cash,SKU-1021,Ventolin Inhaler,Cold & Flu,86,2,172
+TXN-7520,9/25/2026 10:46,BR-01,Dawaya Heliopolis,"12 El Merghany Street, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-27574,Mostafa Fawzy,1514055065,Cash,SKU-1007,Concor 5mg 30 Tabs,Cardiovascular,92,2,184
+TXN-7521,9/25/2026 9:35,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-30091,Hana Naguib,1240660460,Card,SKU-1008,Lipitor 20mg 30 Tabs,Cardiovascular,336,1,336
+TXN-7521,9/25/2026 9:35,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-30091,Hana Naguib,1240660460,Card,SKU-1002,Brufen 400mg 30 Tabs,Pain Relief,54,1,54
+TXN-7521,9/25/2026 9:35,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-30091,Hana Naguib,1240660460,Card,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,1,41
+TXN-7523,9/26/2026 21:54,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0104,Karim Fathy,CU-96727,Reem Nasser,1020751130,Cash,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,1,84
+TXN-7526,9/26/2026 13:09,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1019,Congestal 20 Tabs,Cold & Flu,46,1,46
+TXN-7526,9/26/2026 13:09,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1017,Feroglobin 30 Caps,Vitamins & Supplements,236,2,472
+TXN-7526,9/26/2026 13:09,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-11720,Tarek Lotfy,1524275358,Cash,SKU-1022,Nexium 40mg 14 Tabs,Digestive Health,248,1,248
+TXN-7529,9/27/2026 18:31,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-92808,Mona Ibrahim,+20 11 3098 2218,Cash,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7529,9/27/2026 18:31,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-92808,Mona Ibrahim,1130982218,Cash,SKU-1023,Antinal 24 Caps,Digestive Health,38,2,76
+TXN-7529,9/27/2026 18:31,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-92808,Mona Ibrahim,1130982218,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7532,9/27/2026 20:14,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-59644,Amr Hassan,1168272647,Cash,SKU-1016,Vitamin D3 Drops 10ml,Vitamins & Supplements,118,1,118
+TXN-7532,9/27/2026 20:14,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-59644,Amr Hassan,+20 11 6827 2647,Cash,SKU-1012,Lantus SoloStar Pen,Diabetes,990,1,990
+TXN-7532,9/27/2026 20:14,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-59644,Amr Hassan,1168272647,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,2,1310
+TXN-7534,9/27/2026 9:47,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-63105,Laila Lotfy,1546301029,Cash,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,1,66
+TXN-7534,9/27/2026 9:47,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,CU-63105,Laila Lotfy,1546301029,Cash,SKU-1011,Amaryl 2mg 30 Tabs,Diabetes,84,2,168
+TXN-7535,9/27/2026 18:30,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-50306,Hassan Soliman,1058806059,Cash,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,2,144
+TXN-7535,9/27/2026 18:30,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-50306,Hassan Soliman,1058806059,Cash,SKU-1031,Johnson's Baby Shampoo 300ml,Baby Care,118,3,354
+TXN-7538,9/28/2026 19:16,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0109,Dina El-Gamal,CU-50701,Rania Farouk,1277407662,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7539,9/28/2026 21:41,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7539,9/28/2026 21:41,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Cash,SKU-1020,Otrivin Adult Nasal Spray,Cold & Flu,41,2,82
+TXN-7540,9/28/2026 17:08,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-45142,Omar Naguib,1594519362,Card,SKU-1028,Eucerin Urea Lotion 250ml,Skin Care,705,1,705
+TXN-7540,9/28/2026 17:08,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-45142,Omar Naguib,1594519362,Card,SKU-1009,Aspocid 75mg 30 Tabs,Cardiovascular,18,1,18
+TXN-7540,9/28/2026 17:08,BR-02,Dawaya Maadi,"27 Road 9, Maadi, Cairo",PH-0103,Nourhan Adel,CU-45142,Omar Naguib,1594519362,Card,SKU-1001,Panadol Extra 24 Tabs,Pain Relief,72,2,144
+TXN-7541,9/29/2026 14:17,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,+20 10 7390 8334,Cash,SKU-1030,Similac Gold 1 (400g),Baby Care,598,1,598
+TXN-7541,9/29/2026 14:17,BR-06,Dawaya Mansoura,"55 El-Gomhoria St, Mansoura",PH-0111,Salma Abdelrahman,CU-51675,Youssef Mahmoud,1073908334,Cash,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,1,64
+TXN-7544,9/29/2026 16:11,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1029,Pampers Size 4 (52 pcs),Baby Care,489,1,489
+TXN-7544,9/29/2026 16:11,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1006,Ciprofar 500mg 10 Tabs,Antibiotics,64,3,192
+TXN-7544,9/29/2026 16:11,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0106,Mostafa Ramadan,,,,Cash,SKU-1005,Zithromax 500mg 3 Tabs,Antibiotics,158,1,158
+TXN-7547,9/29/2026 9:14,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-63105,Laila Lotfy,1546301029,Cash,SKU-1013,Accu-Chek Test Strips 50,Diabetes,540,2,1080
+TXN-7548,9/30/2026 17:05,BR-03,Dawaya Nasr City,"71 Abbas El-Akkad St, Nasr City, Cairo",PH-0105,Heba Lotfy,CU-39440,Aya Ibrahim,1070613561,Cash,SKU-1026,CeraVe Moisturising Cream 340g,Skin Care,655,1,655
+TXN-7550,9/30/2026 18:44,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-72750,Ali Fawzy,1056762178,Cash,SKU-1027,La Roche-Posay Anthelios SPF50,Skin Care,1120,1,1120
+TXN-7550,9/30/2026 18:44,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-72750,Ali Fawzy,1056762178,Cash,SKU-1018,Comtrex 20 Tabs,Cold & Flu,52,3,156
+TXN-7550,9/30/2026 18:44,BR-05,Dawaya Smouha,"8 Victor Emmanuel Sq, Smouha, Alexandria",PH-0110,Youssef Hamdy,CU-72750,Ali Fawzy,1056762178,Cash,SKU-1014,Centrum Adults 30 Tabs,Vitamins & Supplements,655,2,1310
+TXN-7552,9/30/2026 17:08,BR-01,Dawaya Heliopolis,"12 El-Merghany St, Heliopolis, Cairo",PH-0101,Amina Mansour,CU-71042,Hassan Shalaby,1245742175,Card,SKU-1003,Cataflam 50mg 20 Tabs,Pain Relief,66,2,132
